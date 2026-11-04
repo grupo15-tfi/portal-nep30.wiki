@@ -11,7 +11,7 @@ flowchart LR
     M[Issue madre<br>con el contrato] --> B[Back<br>acciones y validaciones]
     M --> C[Consulta<br>lo que lee la pantalla]
     M --> F[Pantallas<br>Livewire]
-    B --> P{{Prueba de la<br>historia completa}}
+    B --> P([Prueba de la<br>historia completa])
     C --> P
     F --> P
 ```
