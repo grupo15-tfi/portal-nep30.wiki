@@ -23,16 +23,20 @@ Es el Trabajo Final Integrador del **Grupo 15** de la UTN – Facultad Regional 
 </td></tr></table>
 
 > [!NOTE]
-> Esta wiki es el **borrador del manual de usuario**. Todas las capturas usan **datos de prueba inventados**. La documentación técnica oficial (instalación, servidor, base de datos) está en la carpeta [`docs/`](https://github.com/grupo15-tfi/portal-nep30/tree/develop/docs) del repositorio.
+> El **[manual de usuario definitivo (versión 1.0)](Manual-de-usuario)** ya está completo, con capturas de todas las pantallas. Todas las capturas usan **datos de prueba inventados**. La documentación técnica (instalación, servidor, base de datos) está en la carpeta [`docs/`](https://github.com/grupo15-tfi/portal-nep30/tree/develop/docs) del repositorio.
 
 ## 🧭 Elegí tu recorrido
 
 | | ¿Quién sos? | Qué podés hacer |
 |:---:|---|---|
-| 🌐 | **[Visitante](Manual-Visitante)** | Ver la oferta, encontrar la sede más cercana y preinscribirte desde el celular |
-| 🛠️ | **[Administrador](Manual-Administrador)** | Sedes, planes, cursos, profesores, preinscripciones, alumnos y contenidos del sitio |
-| 👩‍🏫 | **[Profesor](Manual-Profesor)** | Ver tus materias, cargar y corregir notas y tomar asistencia |
-| 🎓 | **[Alumno](Manual-Alumno)** | Consultar tus notas, tu asistencia y tus datos |
+| 🌐 | **[Visitante o aspirante](Manual-Sitio-publico)** | Ver la oferta, encontrar la sede más cercana y preinscribirte desde el celular |
+| 🔐 | **[Ingreso al Campus](Manual-Ingreso)** | Crear tu contraseña, ingresar y recuperarla si te la olvidaste |
+| 🎓 | **[Alumno](Manual-Alumno)** | Consultar notas y asistencia, entregar tareas y descargar tu historial académico |
+| 👩‍🏫 | **[Profesor](Manual-Profesor)** | Ver tus materias, cargar notas, tomar asistencia y corregir tareas |
+| 🛠️ | **[Administrador](Manual-Administrador)** | Sedes, planes, cursos, profesores, preinscripciones, alumnos, contenidos, calendario y auditoría |
+| 🔎 | **[Auditor](Manual-Auditor)** | Supervisar el resumen por sede y la auditoría, en modo de solo lectura |
+
+¿Dudas? Mirá las **[preguntas frecuentes](Manual-Preguntas-frecuentes)**.
 
 ## 📱 Pensado para el celular
 
@@ -54,8 +58,16 @@ Cada pantalla se prueba en **360 px de ancho**: las tablas se convierten en tarj
 
 **Docentes:** Mg. Federico Horacio Britez y Lic. Eduardo Roig · **Tutor de la institución (Product Owner):** Nery Alfredo Aguayo.
 
+## 🚀 Estado del proyecto
+
+- **Versión actual:** [v0.5.1](https://github.com/grupo15-tfi/portal-nep30/releases/tag/v0.5.1) (08/12/2026), con 16 historias de usuario terminadas en cuatro sprints.
+- **Calidad:** 479 pruebas automatizadas en verde y una prueba de carga con 100 usuarios simultáneos sin errores. Ver [Pruebas y calidad](Pruebas-y-calidad).
+- **Próximo paso:** la defensa ante el tribunal y la versión 1.0 en el hosting de la institución.
+
 ## 📚 Más páginas
 
-- 📋 [Historias de usuario](Historias-de-usuario): qué está hecho y qué viene
+- 📘 [Manual de usuario](Manual-de-usuario): los nueve capítulos, por rol
+- 📋 [Historias de usuario](Historias-de-usuario): qué está hecho, qué quedó para el futuro y las versiones
+- 🧪 [Pruebas y calidad](Pruebas-y-calidad): pruebas automatizadas, Lighthouse y prueba de carga
 - 🔁 [Cómo trabajamos](Como-trabajamos): Scrum, ramas, pull requests y pruebas cruzadas
 - 📖 [Glosario](Glosario): preinscripción, lista de espera, cupo, acreditada…

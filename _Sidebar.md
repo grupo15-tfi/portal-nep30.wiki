@@ -2,14 +2,21 @@
 
 **[🏠 Inicio](Home)**
 
-**Manual**
-- [🌐 Visitante](Manual-Visitante)
-- [🛠️ Administrador](Manual-Administrador)
-- [👩‍🏫 Profesor](Manual-Profesor)
-- [🎓 Alumno](Manual-Alumno)
+**📘 Manual de usuario (v1.0)**
+- [Índice del manual](Manual-de-usuario)
+- [1. Introducción](Manual-Inicio)
+- [2. 🌐 Sitio público y preinscripción](Manual-Sitio-publico)
+- [3. 🔐 Ingreso al Campus Virtual](Manual-Ingreso)
+- [4. 🎓 Alumno](Manual-Alumno)
+- [5. 👩‍🏫 Profesor](Manual-Profesor)
+- [6. 🛠️ Administrador](Manual-Administrador)
+- [7. 🔎 Auditor](Manual-Auditor)
+- [8. 📱 Uso desde el celular](Manual-Celular)
+- [9. ❓ Preguntas frecuentes](Manual-Preguntas-frecuentes)
 
 **Proyecto**
 - [📋 Historias de usuario](Historias-de-usuario)
+- [🧪 Pruebas y calidad](Pruebas-y-calidad)
 - [🔁 Cómo trabajamos](Como-trabajamos)
 - [📖 Glosario](Glosario)
 - [📂 Documentación técnica](https://github.com/grupo15-tfi/portal-nep30/tree/develop/docs)
